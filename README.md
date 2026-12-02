@@ -40,6 +40,18 @@ I build systems that have to stay up — and products people actually use.
 
 ---
 
+### 📦 Open-Source Developer Tools (Zero Dependencies)
+
+| Package | What it does | Live Demo | npm |
+|---|---|---|---|
+| **[hooktape](https://github.com/musbabaff/hooktape)** | Local webhook studio, spec-accurate HMAC signer (12 providers), Web Inspector UI & replay CLI | [Playground](https://musbabaff.github.io/hooktape/) | [![npm](https://img.shields.io/npm/v/hooktape.svg)](https://www.npmjs.com/package/hooktape) [![dm](https://img.shields.io/npm/dm/hooktape.svg)](https://www.npmjs.com/package/hooktape) |
+| **[tokentape](https://github.com/musbabaff/tokentape)** | Deterministic LLM (OpenAI, Anthropic, Gemini) & MCP JSON-RPC SSE record/replay cassettes for zero-cost CI | [Action & Docs](https://github.com/musbabaff/tokentape#readme) | [![npm](https://img.shields.io/npm/v/tokentape.svg)](https://www.npmjs.com/package/tokentape) [![dm](https://img.shields.io/npm/dm/tokentape.svg)](https://www.npmjs.com/package/tokentape) |
+| **[toolveil](https://github.com/musbabaff/toolveil)** | Local AI firewall (TypeScript + Python): checksum-validated PII/secret redaction, reversible vault & MCP tool guard | [Playground](https://musbabaff.github.io/toolveil/) | [![npm](https://img.shields.io/npm/v/toolveil.svg)](https://www.npmjs.com/package/toolveil) [![dm](https://img.shields.io/npm/dm/toolveil.svg)](https://www.npmjs.com/package/toolveil) |
+| **[depfence](https://github.com/musbabaff/depfence)** | Supply-chain capability diff & package permission auditor for npm/pnpm with SARIF 2.1.0 & GitHub Action | [Action & Docs](https://github.com/musbabaff/depfence#readme) | [![npm](https://img.shields.io/npm/v/%40musbabaff%2Fdepfence.svg)](https://www.npmjs.com/package/@musbabaff/depfence) [![dm](https://img.shields.io/npm/dm/%40musbabaff%2Fdepfence.svg)](https://www.npmjs.com/package/@musbabaff/depfence) |
+| **[dotpact](https://github.com/musbabaff/dotpact)** | Drift-free `.env` & secret contract CLI + typed runtime validator syncing code, `.env.example`, Docker & GitHub Actions | [Playground](https://musbabaff.github.io/dotpact/) | [![npm](https://img.shields.io/npm/v/dotpact.svg)](https://www.npmjs.com/package/dotpact) [![dm](https://img.shields.io/npm/dm/dotpact.svg)](https://www.npmjs.com/package/dotpact) |
+
+---
+
 ### 🚀 Featured work
 
 | Project | What it is | Stack |
