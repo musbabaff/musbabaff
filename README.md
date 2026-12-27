@@ -22,7 +22,7 @@ I build systems that have to stay up — and products people actually use.
 - 🏢 **Founder & CTO, [Sydnar Technologies](https://sydnar.com)** — web platforms, SaaS and AI integration
 - 🎮 **Founder & CTO, NettyForge** — high-load game server infrastructure on Java & Netty
 - ⚙️ **11+ years** of backend (Java, Node.js, Python) · **5+ years** of modern full-stack (Next.js, React, TypeScript)
-- 🔭 Currently building **Baton** — tooling for sharing and continuing AI work across accounts *(open-source release coming soon)*
+- 🔭 Currently building **[Hevlund](https://hevlund.com)** — launch checks for apps built with AI *(free open beta)*
 - 📍 Denizli, Türkiye · originally from Baku, Azerbaijan
 - 💬 Ask me about distributed backends, Minecraft network architecture, or taking an AI-built app to production
 
